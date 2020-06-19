@@ -1,6 +1,18 @@
 1. Setup Mail Server
 * Install linux server (Ubuntu 20.04)
 * Setup DNS
+
+<code>/etc/ddclient.conf</code>
+
+<pre>
+ssl=yes
+protocol=namecheap
+use=web, web=dynamicdns.park-your-domain.com/getip
+server=dynamicdns.park-your-domain.com
+login=fakemail.stream
+password='[redacted]'
+s1.fakemail.stream
+</pre>
 * Investigate and choose SMTP server.
 ** qmail - poor documentation? Complicated.
 ** opensmptd - has a recent RCE. Complicated.
