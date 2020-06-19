@@ -13,6 +13,20 @@ login=fakemail.stream
 password='[redacted]'
 s1
 </pre>
+
+<code>/etc/default/ddclient</code>
+
+<pre>
+run_dhclient="false"
+run_ipup="true"
+run_daemon="true"
+daemon_interval="120"
+</pre>
+
+<code>
+systemctl enable ddclient.service
+</code>
+
 * Investigate and choose SMTP server.
 ** qmail - poor documentation? Complicated.
 ** opensmptd - has a recent RCE. Complicated.
