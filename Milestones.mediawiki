@@ -1,5 +1,11 @@
 1. Setup Mail Server
-* Investigate and choose SMTP server
-** sendmail
-* Configure so that old messages are deleted based on time/free memory/disk space
-* Configure to drop attachments and truncate messages
+* Install linux server (Ubuntu 20.04)
+* Setup DNS
+* Investigate and choose SMTP server. Currently looking at qmail and opensmtpd.
+** qmail - seems very secure
+** opensmptd - has a recent RCE
+* Install and configure SMTP server
+** old messages are deleted based on time/free memory/disk space
+** drop attachments and truncate messages
+
+2. Configure SSL (LetsEncrypt)
