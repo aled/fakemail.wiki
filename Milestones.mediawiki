@@ -1,11 +1,15 @@
 1. Setup Mail Server
 * Install linux server (Ubuntu 20.04)
 * Setup DNS
-* Investigate and choose SMTP server. Currently looking at qmail and opensmtpd.
-** qmail - seems very secure
-** opensmptd - has a recent RCE
+* Investigate and choose SMTP server.
+** qmail - poor documentation? Complicated.
+** opensmptd - has a recent RCE. Complicated.
+** postfix - ubuntu default.
+** subethasmtp (Java) - no recent dev activity
+** smtpserver (.Net) https://github.com/cosullivan/SmtpServer. Simple and configurable.
 * Install and configure SMTP server
 ** old messages are deleted based on time/free memory/disk space
 ** drop attachments and truncate messages
+** no outgoing connections
 
 2. Configure SSL (LetsEncrypt)
